@@ -15,13 +15,13 @@ Below are some examples of the API usage.
 
 
 ### Creating the controller
-    `final Controller controller = ControllerFactory.builder().
+    final Controller controller = ControllerFactory.builder().
                 setControllerType("opendaylight").
                 setAddress("192.168.1.55").
                 setPort(8181).
                 setUser("usr").
                 setPwd("strong_pwd").
-                build();`
+                build();
 
 
 
@@ -30,15 +30,15 @@ Below are some examples of the API usage.
 Below are some examples of the API usage for the topology's operations.
 
 #### Getting all nodes
-    `controller.getAllNode()`
+    controller.getAllNode()
 
 #### Getting all hosts
-    `controller.getHosts()`
+    controller.getHosts()
 
 ### Statistics operations
 Below are some examples of the API usage for retrieve statistical values such as buyte sent/received/drop, packet sent/received/drop, etc.
 #### Getting stats
-    `controller.getNodeConnection()`
+    controller.getNodeConnection()
 
 
 
@@ -46,16 +46,16 @@ Below are some examples of the API usage for retrieve statistical values such as
 Below are some examples of the API usage for flow's operations.
 
 #### Getting flows
-    `controller.getFlow(switchID,tableID)`
+    controller.getFlow(switchID,tableID)
 
 #### Getting a flow
-    `controller.getFlow(switchID,tableID,entryID)`
+    controller.getFlow(switchID,tableID,entryID)
 
 #### Adding a flow
-    `controller.addFlowEntry(flowname,switchID,priority,tableID,entryID,ipv4Srcs, ipv4Dsts,ipBit,macSrcs,macDsts,outputPort)`
+    controller.addFlowEntry(flowname,switchID,priority,tableID,entryID,ipv4Srcs, ipv4Dsts,ipBit,macSrcs,macDsts,outputPort)
 
 **NOTE**: some parameters can be null
 
 #### Deleting a flow
-    `controller.deleteFlowEntry(switchID,tableID,entryID)`
+    controller.deleteFlowEntry(switchID,tableID,entryID)
 
