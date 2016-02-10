@@ -1,5 +1,3 @@
-[(https://drive.google.com/file/d/0B3k5lXTo2YOrMkhDUjlsSW1OTVU)]
-
 # Welcome to the jFlowLight wiki!
 jFlowLight is a SDN-controller client that allows provisioning and control of an SDN deployment. This includes support for flows, statistics.
 jFlowLight decouples the control from the northbound API provided by SDN-Controllers.
