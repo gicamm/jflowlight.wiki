@@ -36,7 +36,7 @@ Below are some examples of the API usage for the topology's operations.
     controller.getHosts()
 
 ### Statistics operations
-Below are some examples of the API usage for retrieve statistical values such as buyte sent/received/drop, packet sent/received/drop, etc.
+Below are some examples of the API usage for retrieve statistical values such as byte sent/received/drop, packet sent/received/drop, etc.
 #### Getting stats
     controller.getNodeConnection()
 
