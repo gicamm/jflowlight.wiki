@@ -7,7 +7,7 @@ Currently it supports **OpenDaylight**, **Onos**(experimentally) and **Floodligh
 
 
 ## Latest Release (Stable)
-**0.8.3**
+**0.9.0**
 
 ## Quick Usage Guide
 Below are some examples of the API usage.
